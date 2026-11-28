@@ -48,19 +48,19 @@ and turn their data into decisions.
 
 | 30 วันที่ผ่านมา | |
 |---|---|
-| Commits | **158** |
+| Commits | **159** |
 | Repositories ที่มีการพัฒนา | **7** จากทั้งหมด 20 |
 | ผู้พัฒนา | **2** คน |
 
 <p align="center"><img src="./activity.svg" alt="Commits per week, last 12 weeks" width="720"></p>
 
-**ภาษาที่ใช้:** TypeScript 43.4% · Vue 40.4% · JavaScript 8.7% · Python 2.6% · PHP 1.6% · HTML 1.3%
+**ภาษาที่ใช้:** TypeScript 43.4% · Vue 40.4% · JavaScript 8.8% · Python 2.6% · PHP 1.6% · HTML 1.3%
 
 ### 🌐 โปรเจกต์สาธารณะ
 
 - [**nan-lrms**](https://github.com/9nansoft/nan-lrms)
 
-<sub>ตัวเลขนับรวมทุก repository ขององค์กร (ไม่นับ fork และ bot) · repository ส่วนตัวแสดงเป็นตัวเลขรวมเท่านั้น · อัปเดตอัตโนมัติ 28 พ.ย. 2569 14:48</sub>
+<sub>ตัวเลขนับรวมทุก repository ขององค์กร (ไม่นับ fork และ bot) · repository ส่วนตัวแสดงเป็นตัวเลขรวมเท่านั้น · อัปเดตอัตโนมัติ 28 พ.ย. 2569 14:54</sub>
 <!-- ACTIVITY:END -->
 
 ---
