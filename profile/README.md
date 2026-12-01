@@ -48,7 +48,7 @@ and turn their data into decisions.
 
 | 30 วันที่ผ่านมา | |
 |---|---|
-| Commits | **187** |
+| Commits | **189** |
 | Repositories ที่มีการพัฒนา | **8** จากทั้งหมด 20 |
 | ผู้พัฒนา | **2** คน |
 
@@ -60,7 +60,7 @@ and turn their data into decisions.
 
 - [**nan-lrms**](https://github.com/9nansoft/nan-lrms)
 
-<sub>ตัวเลขนับรวมทุก repository ขององค์กร (ไม่นับ fork และ bot) · repository ส่วนตัวแสดงเป็นตัวเลขรวมเท่านั้น · อัปเดตอัตโนมัติ 30 พ.ย. 2569 06:02</sub>
+<sub>ตัวเลขนับรวมทุก repository ขององค์กร (ไม่นับ fork และ bot) · repository ส่วนตัวแสดงเป็นตัวเลขรวมเท่านั้น · อัปเดตอัตโนมัติ 1 ธ.ค. 2569 14:35</sub>
 <!-- ACTIVITY:END -->
 
 ---
