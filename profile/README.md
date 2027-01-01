@@ -48,20 +48,20 @@ and turn their data into decisions.
 
 | 30 วันที่ผ่านมา | |
 |---|---|
-| Commits | **330** |
-| Repositories ที่มีการพัฒนา | **9** จากทั้งหมด 23 |
+| Commits | **337** |
+| Repositories ที่มีการพัฒนา | **10** จากทั้งหมด 23 |
 | ผู้พัฒนา | **2** คน |
 
 <p align="center"><img src="./activity.svg" alt="Commits per week, last 12 weeks" width="720"></p>
 
-**ภาษาที่ใช้:** TypeScript 48.6% · Vue 37.4% · JavaScript 6.0% · Python 3.9% · HTML 1.2% · PHP 1.0%
+**ภาษาที่ใช้:** TypeScript 48.7% · Vue 37.3% · JavaScript 5.9% · Python 3.9% · HTML 1.2% · PHP 1.0%
 
 ### 🌐 โปรเจกต์สาธารณะ
 
 - [**his-connect**](https://github.com/9nansoft/his-connect) — HIS Connection API สำหรับ PHER+, nRefer และ MOPH ERP/CCM
 - [**nan-lrms**](https://github.com/9nansoft/nan-lrms)
 
-<sub>ตัวเลขนับรวมทุก repository ขององค์กร (ไม่นับ fork และ bot) · repository ส่วนตัวแสดงเป็นตัวเลขรวมเท่านั้น · อัปเดตอัตโนมัติ 1 ม.ค. 2570 05:33</sub>
+<sub>ตัวเลขนับรวมทุก repository ขององค์กร (ไม่นับ fork และ bot) · repository ส่วนตัวแสดงเป็นตัวเลขรวมเท่านั้น · อัปเดตอัตโนมัติ 2 ม.ค. 2570 05:38</sub>
 <!-- ACTIVITY:END -->
 
 ---
